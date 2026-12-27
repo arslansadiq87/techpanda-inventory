@@ -37,7 +37,7 @@
 
 Local-only electronics inventory for components, modules, boards, tools, consumables, projects, stock movement, images, reports, and backups.
 
-<a href="https://your-webpage.com">TechPanda Inventory – Electronics Component Inventory Software</a>
+<a href="https://techpandalabs.com/software/techpanda-inventory/">TechPanda Inventory – Electronics Component Inventory Software</a>
 
 ## Stack
 
